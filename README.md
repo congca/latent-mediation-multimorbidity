@@ -8,10 +8,6 @@ This repository does not contain participant-level data.
 
 ## Files
 
-build_gene_carrier_matrix.py
-
-Main analysis script.
-
 Expected local inputs:
 
 omim_genes.csv
@@ -30,7 +26,7 @@ Workspace paths are defined through environment variables and may need to be ada
 gene_carriers.mt
 sample_plp_counts.tsv.bgz
 plp_variants.tsv.bgz
-
+etc.
 ## Data access
 
 The underlying genomic data are available only to approved researchers through the All of Us Research Program.
